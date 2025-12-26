@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #20e87a;
+  background: linear-gradient(
+    90deg,
+    rgba(32, 232, 122, 0.69) 0%,
+    rgba(112, 215, 255, 1) 35%,
+    rgba(190, 230, 92, 1) 100%
+  );
+  background-color: white;
+  height: 100vh;
+  width: 100vw;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 300px 300px 300px;
+  grid-template-rows: 200px 200px 200px;
+  height: 100vh;
+  width: 100vw;
+  padding-left: 220px;
+  padding-top: 10px;
+  background-repeat: no-repeat;
+  /* Only horizontal space */
+column-gap: 20px;
+
+/* Only vertical space */
+row-gap: 10px;
+
+  
+}
+
+.grid-box {
+  background-color: rgb(191, 140, 250);
+  border-radius: 10px;
+  margin: 5px;
+  padding: 10px;
+  box-shadow: 1px 2px 31px 19px rgba(18, 17, 17, 0.58);
+  -webkit-box-shadow: 1px 2px 31px 19px rgba(10, 10, 10, 0.58);
+  -moz-box-shadow: 1px 2px 31px 19px rgba(24, 23, 23, 0.58);
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out;
+  position: relative;
+}
+.grid-container :nth-child(1) {
+  background-image: url(1.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(2) {
+  background-image: url(2.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(3) {
+  background-image: url(3.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(4) {
+  background-image: url(4.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(5) {
+  background-image: url(5.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(6) {
+  background-image: url(6.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(7) {
+  background-image: url(7.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(8) {
+  background-image: url(8.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-container :nth-child(9) {
+  background-image: url(9.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(150, 103, 196, 0.138);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 15px;
+}
+
+.grid-box:hover {
+  transform: scale(1.05);
+}
+
+.grid-box:hover::after {
+  opacity: 1;
+}
+
+.grid-box:nth-child(1)::after {
+ background: linear-gradient(#11998E,#38EF7D);
+}
+.grid-box:nth-child(2)::after {
+ background: linear-gradient(#A9F1DF , #FFBBBB);
+}
+.grid-box:nth-child(3)::after {
+  background: linear-gradient(#93A5CF , #E4EfE9);
+}
+.grid-box:nth-child(4)::after {
+  background: linear-gradient(#868F96 , #596164);
+}
+.grid-box:nth-child(5)::after {
+  background: linear-gradient(#FFECD2 , #FCB69F);
+}
+.grid-box:nth-child(6)::after {
+  background: linear-gradient(#5d4157, #a8caba);
+}
+.grid-box:nth-child(7)::after {
+  background: linear-gradient(#12c2e9, #c471ed, #f64f59);
+}
+.grid-box:nth-child(8)::after {
+   background: linear-gradient(#009245,#FCEE21);
+}
+.grid-box:nth-child(9)::after {
+  background: linear-gradient(#642bff, #ff22e6);
+}
+
+::-webkit-scrollbar {
+  width: 15px;
+}
+
+::-webkit-scrollbar-track {
+   background: #d1e5ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#642bff, #ff22e6);
+  border-radius: 10px;
+}
